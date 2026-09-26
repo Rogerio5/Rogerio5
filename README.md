@@ -28,13 +28,26 @@
 
 ## 👋 Sobre mim
 
-Sou formado em **Engenharia de Software** e **Gestão da Qualidade**, com desenvolvimento de projetos nas áreas de **Inteligência Artificial, Engenharia de Dados, Machine Learning, MLOps, IA Generativa, APIs, Cloud Computing e Engenharia de Software**.
+## 👨‍💻 Sobre mim
 
-Atualmente, concentro meus estudos e projetos na construção de soluções utilizando **Python, FastAPI, LLMs, RAG, agentes inteligentes, Machine Learning, PostgreSQL, SQL, processamento de dados, APIs e arquiteturas orientadas a serviços**.
+🎓 Formado em **Engenharia de Software** e **Gestão da Qualidade**, com foco em **Inteligência Artificial, Machine Learning e IA Generativa**.
 
-Também venho desenvolvendo experiência prática em **Machine Learning Engineering e MLOps**, trabalhando com treinamento e avaliação de modelos, monitoramento de drift, observabilidade, governança de modelos, Continuous Evaluation, CI/CD e retraining governado.
+🤖 Desenvolvo projetos com **Python, FastAPI, LLMs, RAG, LangGraph, agentes de IA, PostgreSQL, SQL, APIs REST e Docker**.
 
-Meu foco está em transformar modelos, dados e componentes de Inteligência Artificial em **aplicações utilizáveis, integradas, confiáveis e orientadas a problemas reais**.
+📊 Aplico essas tecnologias em projetos como:
+- agentes inteligentes para análise de reembolsos;
+- plataformas de inteligência financeira;
+- sistemas de detecção de fraudes;
+- aplicações com Machine Learning e MLOps.
+
+⚙️ Também desenvolvo experiência prática em **Machine Learning Engineering e MLOps**, incluindo:
+- avaliação e explicabilidade de modelos;
+- monitoramento de drift;
+- Continuous Evaluation;
+- CI/CD;
+- governança de modelos.
+
+🎯 Meu objetivo é transformar **modelos, dados e agentes de IA em aplicações confiáveis, testáveis, integradas e prontas para uso**, combinando **IA, backend e cloud**.
 
 ---
 
