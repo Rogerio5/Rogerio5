@@ -6,7 +6,7 @@
 
 **GenAI • RAG • LLMs • Agentic AI • Python • FastAPI • Machine Learning • MLOps • AWS • OCI**
 
-> **Inteligência Artificial, dados e engenharia de software aplicados à construção de soluções confiáveis, escaláveis e orientadas a problemas reais.**
+> **Inteligência Artificial, dados, automações e engenharia de software .**
 
 <br>
 
