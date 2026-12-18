@@ -1,6 +1,6 @@
 <div align="center">
 
-# 👨🏻‍💻 Rogério Augusto Sabino
+# 👨🏻‍💻 Rogerio Augusto Sabino
 
 ### 🤖 Engenharia de IA & Dados
 
